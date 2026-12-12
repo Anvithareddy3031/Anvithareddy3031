@@ -11,10 +11,10 @@ I build machine learning systems and put them where people can try them.
 | Project | What it is | Built with |
 |---|---|---|
 | [Hyderabad Traffic Arena](https://github.com/Anvithareddy3031/hyderabad-traffic-arena) ([live](https://hyderabad-traffic-arena.vercel.app)) | Fixed timers vs a central DQN vs per-junction agents on real Hyderabad road geometry, with simulated demand | Python, PyTorch, JavaScript |
-| [Algorithmic Turn in HRM](https://github.com/Anvithareddy3031/hrm) | Bibliometric analysis of 6,546 Scopus publications, 2018–2026 | Python, pandas |
+| [Algorithmic Turn in HRM](https://github.com/Anvithareddy3031/ai-in-hrm-bibliometrics) | Bibliometric analysis of 6,546 Scopus publications, 2018–2026 | Python, pandas |
 | [Society Web App](https://github.com/Anvithareddy3031/Society-Web-app) | Bilingual (English/Telugu) website with admin panel for a teachers' welfare society | Flask, SQLite, Bootstrap |
-| [Voice Assistant](https://github.com/Anvithareddy3031/SyntecxhubProject-4) | Offline speech recognition and speech output in a desktop app | Vosk, Tkinter |
-| [Face Recognition](https://github.com/Anvithareddy3031/SyntecxhubProject-3) | Capture, train and recognise faces from a webcam | OpenCV |
+| [Voice Assistant](https://github.com/Anvithareddy3031/offline-voice-assistant) | Offline speech recognition and speech output in a desktop app | Vosk, Tkinter |
+| [Face Recognition](https://github.com/Anvithareddy3031/face-recognition-opencv) | Capture, train and recognise faces from a webcam | OpenCV |
 
 ## Experience
 
